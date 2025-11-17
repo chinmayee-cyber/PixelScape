@@ -31,13 +31,13 @@ const client = createClient('****');
 
 ## Authors
 
-* **Belgin** - *All Works* - [Belgin](https://github.com/ibelgin)
+* **Chinmayee** - *All Works* - [Chinmayee](https://github.com/chinmayee-cyber)
 
 ## Problems ?
 
-* Contact Me At [Instagram](https://www.instagram.com/reactnative.modules/)
+* Contact Me At [Email](chinmayeebc1@gmail.com)
 
-*  My [LinkedIn](https://www.linkedin.com/in/belgin-jarosh/)
+*  My [LinkedIn](https://www.linkedin.com/in/chinmayee-bc/)
 
 ## Acknowledgments
 
