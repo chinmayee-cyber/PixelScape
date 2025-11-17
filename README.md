@@ -1,4 +1,4 @@
-# Wallpaper App
+# PixelScape
 
 ## Wallpaper App In React Native
 
